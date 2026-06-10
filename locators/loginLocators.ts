@@ -1,0 +1,5 @@
+export const loginLocators = {
+  usernameInput: 'input[name="username"]',
+  passwordInput: 'input[name="password"]',
+  loginButton: 'button[type="submit"]',
+};
